@@ -33,7 +33,6 @@ Step 3:
 <img width="737" height="768" alt="24fba8b0-4265-402b-a327-20cdcbac8855" src="https://github.com/user-attachments/assets/7ebc9824-ba5c-4ed7-b0c0-b958b050a15b" />
 
 
-
 ## OUTPUT:
 <img width="1600" height="900" alt="63906765-88ec-48a6-9b27-e0c8e5934de0" src="https://github.com/user-attachments/assets/7dc948ef-3366-4d8e-b29d-4c48457348d3" />
 <img width="1130" height="797" alt="0c0af516-cfad-4e02-9169-b7dbbbd1cbd9" src="https://github.com/user-attachments/assets/6ac0f12b-7c38-447a-b0b8-253406fc5a2e" />
