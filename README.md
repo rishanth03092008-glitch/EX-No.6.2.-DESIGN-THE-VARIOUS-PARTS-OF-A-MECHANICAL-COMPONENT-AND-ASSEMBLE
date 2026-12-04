@@ -34,7 +34,8 @@ Step 3:
 
 
 ## OUTPUT:
-<img width="1600" height="900" alt="63906765-88ec-48a6-9b27-e0c8e5934de0" src="https://github.com/user-attachments/assets/7dc948ef-3366-4d8e-b29d-4c48457348d3" />
+<img width="1600" height="841" alt="63906765-88ec-48a6-9b27-e0c8e5934de0" src="https://github.com/user-attachments/assets/2808f38a-b3f9-49c4-8213-4aea6a5446f4" />
+
 <img width="1130" height="797" alt="0c0af516-cfad-4e02-9169-b7dbbbd1cbd9" src="https://github.com/user-attachments/assets/6ac0f12b-7c38-447a-b0b8-253406fc5a2e" />
 
 ## RESULT:
